@@ -1,0 +1,8 @@
+{
+  "name": "paginationGrid",
+  "version": "12.1.1",
+  "homepage": "https://github.com/mak58/PaginationGrid",
+  "description": "Delphi unit to manager pagination data.",
+  "repository": "github:mak58/PaginationGrid",
+  "dependencies": {}
+}
